@@ -1,0 +1,268 @@
+html {
+    
+    font-family: 'Noto Sans JP' , sans-serif;
+}
+
+.pop {font-family: 'Poppins', sans-serif;}
+
+.container {
+     width: 90%;         /* <--横幅がブラウザの90%の横幅--> */
+     max-width: 1120px;  /* 最大でも1120pxにとどめる */
+     margin: 0 auto;     /*上下の余白を0にする, 左右の余白を中央に揃える*/
+     position: relative;
+}
+
+.flex {
+     display: flex;  /*横並びにする */ 
+     justify-content: space-between;  /*要素の間に空白を作る*/
+     flex-wrap: wrap;   /*横幅が狭くなったら自動的に改行してくれる*/
+     align-items: center;  /*上下の中央ぞろえをする*/
+}
+
+/* ヘッダー */
+header {
+    padding: 27px 0;  /*上下左右の余白を設定する*/
+
+}
+
+
+.logo {
+    font-size: 24px;  /*文字の大きさ*/
+    font-weight: 700;   /*文字の太さ*/
+    letter-spacing: -0.04em;  /*文字の幅*/
+
+}
+
+.logo span {
+    color: #80BA4A;
+}
+
+.header_menu li {
+    margin-left: 40px;   /*要素の左側に空白を開ける*/
+}
+
+.header_menu li a {
+    transition: 0.3s;   /*最初は黒なので、黒に戻るまでの遅延時間*/
+}
+
+.header_menu li a:hover {
+    color: #80BA4A;  /*要素のカラーを緑*/ /*ホバーを入れることでマウスカーソルを当てた時だけ緑になる*/
+    transition: 0.3s;   /*緑になるまでの遅延時間*/
+}
+
+@media only screen and (max-width: 768px) {
+    header .container{
+        justify-content: center;
+    }
+    .header_menu li {
+        margin: 20px 16px 0;
+    }
+}
+
+/* メイン */
+#hero {
+    background-image: url(../images/hero.jpg);
+    background-position: center;  /*上下中央に画像をそろえる*/
+    background-size: cover;  /*画像を全体に表示する*/
+    height: 480px;  /*立幅の調整*/
+    border-radius: 30px;  /*画像の端に丸みをつける*/
+    display: flex;
+    align-items: center;   /*縦方向に中央ぞろえする*/
+    margin-bottom: 90px;    /*画像の下に空白を開ける*/
+    overflow: hidden;    /*幅を超えたので超えた分は非表示*/
+}
+#hero::before {
+    content: '';  /*cssから文字を打てる、この場合は空白*/
+    width: 100%;   /*横幅*/
+    height: 100%;  /*立幅*/
+    background-color: black;
+    position: absolute;  /*全体に表示させて浮かせる*/
+    top: 0; /*:上0*/
+    left: 0; /*左0*/
+    opacity: 0.3;  /*透明度*/
+    z-index: 1;  /*重なり順,一番下の状態*/
+}
+
+.hero_inner {
+    z-index: 2;  /*重なり順,一番下より上*/
+    color: aliceblue;
+    width: 100%; /*横幅*/
+    text-align: center;  /*文字を中央ぞろえ*/
+}
+
+.hero_inner p {
+    font-size: 20px;
+    font-weight: 500;
+    margin-bottom: 16px;
+}
+
+.hero_inner h1 {
+    font-size: 32px;
+    font-weight: 700;
+    margin-bottom: 30px;
+}
+
+@media only screen and  (max-width:768px) {
+
+}
+
+
+/* コンセプト */
+#consept {
+    margin-bottom: 120px;
+}
+
+.title {
+    font-size: 20px;
+    font-weight: 500;
+    color: #80BA4A;
+    margin-bottom: 40px;
+}
+
+#consept h3 {
+    font-size: 36px;
+    font-weight: 700;
+    margin-bottom: 60px;
+}
+
+.column-2 {
+    width: 48%; /*横幅*/
+}
+
+.text {
+    line-height: 2; /*行間*/
+}
+
+.consept_img {
+    background-image: url(../images/concept.jpg);
+    background-position: center;  /*上下中央に画像をそろえる*/
+    background-size: cover;  /*画像を全体に表示する*/
+    height: 340px;  /*立幅の調整*/
+    border-radius: 20px;  /*画像の端に丸みをつける*/
+}
+
+.heading {
+    font-family: 'Dancing Script' , cursive;
+    font-size: 200px;
+    font-weight: 700;
+    color: #80BA4A;
+    opacity: 0.1;
+    position: absolute;
+    top: 0;
+    right: 0;
+    transform: translateY(-30%);  /*平行移動させる*/
+    z-index: -1;
+}
+
+
+/* サービス */
+#service {
+    margin-bottom: 120px;
+}
+
+.service_inner {
+    margin-bottom: 40px;
+    position: relative;
+}
+
+.column-40 {
+    width: 40%;
+
+}
+
+.column-55 {
+    width: 55%;
+}
+
+#service img {
+    border-radius: 20px;
+}
+
+#service h3 {
+    font-size: 24px;
+    font-weight: 700;
+    margin-bottom: 24px;
+}
+
+.business {
+    color: #80BA4A;
+    opacity: 0.1;
+    font-size: 130px;
+    font-weight: 700;
+    transform: translateY(-10%);
+    top: 0;
+    right: 0;
+}
+
+/* カンパニー */
+#company {
+    margin-bottom: 120px;
+}
+
+#company dl {
+    max-width: 900px;
+    margin-left: auto;
+}
+
+#company dt {
+    width: 30%;
+    padding: 48px 0;
+    font-weight: 500;
+    border-bottom: solid 1px #D2ECBA;  /*線を引く */
+
+}
+
+#company dd {
+    width: 70%;
+    padding: 48px 0;
+    border-bottom: solid 1px #D2ECBA;  /*線を引く */
+}
+
+/* ボトム */
+.column-a {
+    background-image: url(../images/bottom1.jpg);
+    background-position: center;  /*上下中央に画像をそろえる*/
+    background-size: cover;  /*画像を全体に表示する*/
+    height: 270px;  /*立幅の調整*/
+    width: 24%;
+    border-radius: 20px;  /*画像の端に丸みをつける*/
+}
+
+.column-b {
+    background-image: url(../images/bottom2.jpg);
+    background-position: center;  /*上下中央に画像をそろえる*/
+    background-size: cover;  /*画像を全体に表示する*/
+    height: 270px;  /*立幅の調整*/
+    width: 18%;
+    border-radius: 20px;  /*画像の端に丸みをつける*/
+}
+
+.column-c {
+    background-image: url(../images/bottom3.jpg);
+    background-position: center;  /*上下中央に画像をそろえる*/
+    background-size: cover;  /*画像を全体に表示する*/
+    height: 270px;  /*立幅の調整*/
+    width: 24%;
+    border-radius: 20px;  /*画像の端に丸みをつける*/
+}
+
+.column-d {
+    background-image: url(../images/bottom4.jpg);
+    background-position: center;  /*上下中央に画像をそろえる*/
+    background-size: cover;  /*画像を全体に表示する*/
+    height: 270px;  /*立幅の調整*/
+    width: 28%;
+    border-radius: 20px;  /*画像の端に丸みをつける*/
+}
+
+/* フッター */
+
+footer {
+    text-align: center; /*要素を中央ぞろえにする*/
+    padding: 90px;
+}
+
+.copyright {
+    font-size: 12px;
+    margin-top: 40px;
+}
